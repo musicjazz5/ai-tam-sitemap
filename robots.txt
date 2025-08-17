@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+
+# Allow search engines to crawl all content
+Allow: /market-analysis
+Allow: /ai-insights
+Allow: /predictions
+Allow: /recommendations
+Allow: /stock-tracking
+Allow: /market-cap
+
+# Disallow sensitive or administrative paths
+Disallow: /logs/
+Disallow: /data/
+Disallow: /config/
+Disallow: /services/
+Disallow: *.log
+Disallow: *.db
+
+# Sitemap location
+Sitemap: https://ai-tam.org/sitemap.xml
+
+# Crawl delay (optional - helps with server load)
+Crawl-delay: 1
